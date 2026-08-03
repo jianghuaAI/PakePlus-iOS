@@ -26,8 +26,8 @@
 	<key>USERAGENT</key>
 	<string></string>
 	<key>WEBURL</key>
-	<string>https://erp.jlcakf.com/?biz=rehab</string>
+	<string>https://erp.jlcakf.com/?biz=hospital</string>
 	<key>CFBundleDisplayName</key>
-	<string>儿童康复中心</string>
+	<string>慈爱康复医院</string>
 </dict>
 </plist>
